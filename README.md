@@ -9,8 +9,8 @@
 ![Sample](./assets/sample.png)
 
 ### Final Results — Optimized Job Scheduling
-![Results](./assets/result1.png)
-![Results](./assets/result2.png)
+![Results](./assets/results1.png)
+![Results](./assets/results2.png)
 
 ## 📌 Project Overview
 
